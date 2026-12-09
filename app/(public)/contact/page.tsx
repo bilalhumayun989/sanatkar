@@ -2,7 +2,7 @@
 
 import Navbar from '@/app/components/layout/Navbar';
 import Footer from '@/app/components/layout/Footer';
-import { Send, User, Mail, Phone, MessageSquare, MapPin, Clock, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
+import { Send, User, Mail, Phone, MessageSquare, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { useState } from 'react';
 import { useLanguage } from '@/lib/LanguageContext';
 
@@ -49,9 +49,6 @@ export default function ContactPage() {
                     </div>
 
                     <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-                        <span className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary mb-6 shadow-sm">
-                            <Sparkles size={14} /> Get In Touch
-                        </span>
                         <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-[1.08] mb-4 text-slate-900">
                             Let's Talk Business
                         </h1>
@@ -63,11 +60,10 @@ export default function ContactPage() {
 
                 {/* ── Quick Contact Badges ── */}
                 <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-7 relative z-20 mb-16">
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-5xl mx-auto">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-3xl mx-auto">
                         {[
                             { icon: <Phone size={20} />, label: 'Direct Helpline', value: '0800-SANAT-KAR' },
                             { icon: <Mail size={20} />, label: 'Email Support', value: 'support@sanatkar.com' },
-                            { icon: <Clock size={20} />, label: 'Working Hours', value: 'Mon–Sat, 9:00 AM – 6:00 PM' },
                         ].map((item, i) => (
                             <div key={i} className="flex items-center gap-4 bg-white border border-slate-200/80 rounded-2xl p-4 shadow-sm hover:shadow-md hover:border-primary/40 transition-all duration-300 group">
                                 <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 text-primary flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-all duration-300">
@@ -96,22 +92,6 @@ export default function ContactPage() {
                                 <p className="text-slate-600 text-sm leading-relaxed font-medium max-w-md">
                                     Looking for rare industrial parts, wholesale machinery, or dynamic seller support? Fill in the details and our engineering consultants will connect with you.
                                 </p>
-                            </div>
-
-                            {/* Location Details */}
-                            <div className="p-6 bg-white border border-slate-200 rounded-2xl space-y-4 shadow-sm">
-                                <div className="flex items-start gap-4">
-                                    <div className="w-10 h-10 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary shrink-0">
-                                        <MapPin size={20} />
-                                    </div>
-                                    <div>
-                                        <p className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest mb-1">Headquarters</p>
-                                        <p className="text-sm font-semibold text-slate-800 leading-relaxed">
-                                            123 Industrial Area, Canal Bank Road,<br />
-                                            Faisalabad, Pakistan
-                                        </p>
-                                    </div>
-                                </div>
                             </div>
 
                             {/* Direct support contact */}
@@ -231,19 +211,6 @@ export default function ContactPage() {
                 </section>
 
                 {/* ── Map Card ── */}
-                <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-                    <div className="rounded-3xl overflow-hidden border border-slate-200 h-64 sm:h-80 bg-white relative flex items-center justify-center group shadow-sm">
-                        <div className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:20px_20px] opacity-50" />
-                        <div className="relative z-10 text-center p-6 bg-white/90 backdrop-blur-md border border-slate-200 rounded-2xl max-w-sm shadow-lg group-hover:border-primary/40 transition-all duration-300">
-                            <div className="w-12 h-12 bg-primary/10 border border-primary/20 text-primary rounded-xl flex items-center justify-center mx-auto mb-3">
-                                <MapPin size={24} />
-                            </div>
-                            <h4 className="text-base font-extrabold text-slate-900">Faisalabad, Pakistan</h4>
-                            <p className="text-xs text-slate-500 mt-1 font-medium">123 Industrial Area, Canal Bank Road</p>
-                        </div>
-                    </div>
-                </section>
-
             </main>
 
             <Footer />
