@@ -36,6 +36,8 @@ export default function Footer() {
     {
       heading: t('footer_legal_heading'),
       links: [
+        { label: 'Report an Ad / Report a User', href: '/report' },
+        { label: t('footer_listing_guidelines'), href: '/listing-guidelines' },
         { label: t('footer_privacy'), href: '/privacy-policy' },
         { label: t('footer_terms'), href: '/terms-and-conditions' },
       ],
@@ -43,7 +45,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="hidden md:block bg-[#0e1a1f] text-slate-400" id="contact">
+      <footer className="bg-[#0e1a1f] text-slate-400" id="contact">
 
       {/* ── Main grid ── */}
       <div className="mx-auto max-w-7xl px-6 pb-16 pt-16 lg:px-8">
